@@ -1,1 +1,30 @@
-/* Add styles here */
+body {
+    font-family: sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    padding: 20px;
+  }
+  
+  h1 {
+    color: #ff6600;
+  }
+  
+  h2 {
+    color: #0077cc;
+  }
+  
+  img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+  }
+  
+  p {
+    margin-bottom: 20px;
+  }
+  
+  ol,
+  ul {
+    margin-bottom: 20px;
+  }
+  
